@@ -1,0 +1,322 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'poppins';
+  font-family:"chelsea market"
+}
+html{
+    scroll-behavior: smooth;
+}
+body {
+    width: 100%;
+    overflow-x: hidden; 
+    background-color: #0b0b0d; 
+}
+
+header {
+  background:
+  url("Gemini_Generated_Image_qvkzysqvkzysqvkz.png") center/cover;
+  height:100vh;
+  width:100%;
+      
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px; /* margin: 0 60px ki jagah padding use karo */
+}
+
+.navbar .logo {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 35px; /* Links ke beech perfect space */
+    align-items: center;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.1rem; /* 250% bohot bada tha, 1.1rem bilkul clean dikhega */
+    font-weight: 500;
+    padding-bottom: 4px;
+    transition: border-bottom 0.2s ease;
+}
+
+.navbar ul li a:hover {
+    border-bottom: 2px solid purple;
+}
+
+.content {
+    padding-left: 60px;
+    margin-top: 100px;
+    color: #fff;
+}
+.content h1{
+   
+    line-height: 250%;
+    font-weight:400
+}
+.content h2{
+   letter-spacing:0.3rem;
+   font-weight:400;
+   margin-bottom:5px;
+   
+}
+.content hr{
+    width:20%;
+    height:4% ;
+}
+
+.myself .about{
+    color:#fff;
+    text-align: center;
+    margin-top:0px;
+    margin-bottom:40px;
+    padding-top:200px;
+    letter-spacing: 20px;
+    
+}
+
+.myself{
+    background-color: #0d0d11;
+    height:100%
+}
+.myself p{
+    text-align: center;
+    color:#fff;
+    font-size:20px;
+}
+.myself hr{
+    transform: translateY(-40px);
+    margin:0 auto;
+    width:10%;
+    height:3px;
+    background-color: #fff;
+}
+
+.container{
+    display:flex;
+    justify-content: space-around;
+    margin-top:100px;
+    height:100%
+}
+.tools{
+    background-color: #131417;
+    border-radius:20px;
+    height:auto;
+    padding:3%;
+}
+.tools h1{
+   border-radius:9999px;
+   background: linear-gradient(#1b263d,#0f1c34);
+               
+   color:#fff;
+   padding:20px;
+}
+
+.tools .logo{
+    font-size:3rem;
+    /* text-align:center; */
+    margin-top:50px;
+    display:flex;
+    justify-content: space-around;
+
+}
+.tools .logo .html{
+    border-radius: 16px;
+    background-color:#0f1c34;
+    padding:3%;
+    color:#E34F26;
+    font-size:7rem;
+    transition: transform 0.2s ease 
+
+}
+.tools .logo .css{
+    background-color: #0f1c34;
+    border-radius: 16px;
+    font-size:7rem;
+    padding:3%;
+    color:rgb(40, 40, 136);
+    transition: transform 0.2s ease;
+}
+.flex{
+    display:block;
+}
+.kucchbhi{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.kucchbhi .javascript{
+    border-radius: 18px;
+    background-color: #0f1c34;
+    font-size:7rem;
+    padding:10%;
+    transform: translateY(-25px);
+    color:#F7DF1E;
+    transition: transform 0.2s ease;
+}
+
+.kucchbhi .python{
+  background:linear-gradient(#D97706,#EAB308);
+  font-size:7rem;
+  transform: translateY(-15px);  
+  border-radius:18px;
+  padding:4%; 
+  transition: transform 0.2s ease;
+}
+
+.container .project{
+    background-color:#131417;
+    border-radius:20px;
+    height:auto;
+    padding:4%;
+    width:500px;
+    display:block;
+}
+
+.container .project h1{
+ 
+ border-radius:20px;
+ background:linear-gradient(#1b263d,#0f1c34);
+ font-size:2rem;
+ padding:5%;
+ width:150px;
+ transform: translateX(120px);
+ margin-bottom:80px;
+ 
+}
+.myself .project .work {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.myself .project .work a {
+    display: inline-flex;
+    text-decoration: none;
+}
+
+.myself .project .work ion-icon {
+    font-size: 3rem; 
+    color: #ffffff;
+    background-color: #0f1c34;
+    padding: 14px;
+    border-radius: 16px;
+    transition: transform 0.2s ease;
+}
+
+.myself .project .work ion-icon:hover {
+    transform: scale(1.1);
+}
+.tools .logo .html:hover{
+    transform: scale(1.1);
+}
+.tools .logo .css:hover{
+    transform: scale(1.1);
+}
+.tools .kucchbhi .javascript:hover{
+    transform: scale(1);
+}
+.tools .kucchbhi .python:hover{
+    transform:scale(1.1)
+}
+
+/* Parent Section Background */
+.sec-2 {
+  background-color: #0d0d11;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 1st Card jaisa Outer Container */
+.card-container {
+  width: 320px;
+  min-height: 380px;
+  background-color: #12131a; /* Dark card surface */
+  border-radius: 24px;
+  border: 1px solid #20222e;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  transform: translateX(190%);
+  margin-top:90px;
+}
+
+/* Rounded Pill Badge */
+.card-badge {
+  background-color: #1a233a; /* Dark blue badge tint */
+  padding: 10px 24px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.card-badge h2 {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Icons Row / Grid */
+.icons-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Square Icon Boxes (Tools/Works card ki tarah) */
+.icon-box {
+  width: 75px;
+  height: 75px;
+  background-color: #161b2a;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.icon-box ion-icon {
+  font-size: 38px;
+  color: #ffffff;
+}
+
+.icon-box:hover {
+  transform: translateY(-4px);
+  background-color: #1e2538;
+}
+.contact h2{
+    text-align:center;
+    color:#fff;
+    font-size:2rem;
+    letter-spacing: 1.5%;
+    margin-top:2.5%
+}
+.contact hr{
+    width:60%;
+    margin:20px auto;
+    display:block;
+    
+    /* margin-left:auto;
+    margin-right:auto */
+}
